@@ -16,3 +16,10 @@
 V0.9.3: Chromium set_content, 320/390/768/1024/1366px title centering and no overflow PASS; start game 30-day progress PASS. File navigation blocked by environment; no new persistence test.
 
 V0.9.4: Chromium set_content, 320/390/768/1024/1366px quote single-line fit and centering within content box PASS. No new gameplay or persistence tests.
+
+## V0.9.4 源码整理复验
+
+- PASS：移除未使用函数、状态变量、统计变量、冗余 CSS；补充核心逻辑注释。未改变事件数据、概率及存档格式。
+- PASS：800 局机械策略回归，400 局首项策略耗尽资金，400 局择优策略完成挑战，风险损失合计 0；资金账本、概率边界、连锁事件、模拟存档恢复、折叠复盘、移动端溢出与 JS 异常检查均通过。
+- PASS：320 / 390 / 768 / 1024 / 1366 px 下，首页、游戏、反馈、结算共 20 组截图与整理前逐像素一致（关闭动画、固定测试事件）。
+- NOT RUN：真实页面刷新持久化（环境阻止页面导航）、真实玩家测试、线上部署复验。
