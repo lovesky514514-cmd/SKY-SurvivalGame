@@ -2,7 +2,7 @@
 
   <img src="assets/icon.png" alt="小心有诈！游戏图标" width="120" height="120">
 
-  <h1>小心有诈！・SKY-SurvivalGame｜反诈生存模拟游戏</h1>
+  <h1>小心有诈!・SKY-SurvivalGame｜反诈生存模拟游戏</h1>
 
   <p><strong>今天也没被骗！！我的钱呢！！？</strong></p>
 
